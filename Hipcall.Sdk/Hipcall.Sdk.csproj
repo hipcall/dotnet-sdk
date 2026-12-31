@@ -11,8 +11,8 @@
     <Authors>Abdulvahap Fansa, Hipcall</Authors>
     <Company>Hipcall</Company>
     <Description>Hipcall API'leri ile entegrasyon sağlamak için resmi C# .NET 8 SDK'si. OAuth2 desteği ve tüm REST API endpointlerini içerir.</Description>
-    <PackageProjectUrl>https://github.com/Fabsava/hipcall-sdk-dotnet</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/Fabsava/hipcall-sdk-dotnet</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/hipcall/dotnet-sdk</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/hipcall/dotnet-sdk</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageTags>hipcall;sdk;api;rest;telephony;csharp;dotnet</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
